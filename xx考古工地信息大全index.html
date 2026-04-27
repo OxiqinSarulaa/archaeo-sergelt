@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>XX考古工地总记录</title>
+    <style>
+        /* 基础样式，干净适配考古记录风格 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "微软雅黑", "宋体", sans-serif;
+        }
+        body {
+            background-color: #f8f9fa;
+            padding: 30px 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            font-size: 28px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 15px;
+        }
+        /* 搜索框样式 */
+        .search-box {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        #search-input {
+            width: 500px;
+            height: 45px;
+            padding: 0 20px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 16px;
+            margin-right: 10px;
+        }
+        #search-btn {
+            height: 45px;
+            padding: 0 25px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        #search-btn:hover {
+            background-color: #2980b9;
+        }
+        /* 内容板块样式 */
+        .section {
+            margin-bottom: 35px;
+        }
+        .section-title {
+            font-size: 20px;
+            color: #34495e;
+            margin-bottom: 15px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+        }
+        .section-title::before {
+            content: "";
+            display: inline-block;
+            width: 4px;
+            height: 24px;
+            background-color: #3498db;
+            margin-right: 10px;
+            border-radius: 2px;
+        }
+        .sub-item {
+            margin-left: 25px;
+            margin-bottom: 10px;
+            padding: 8px 12px;
+            background-color: #f9f9f9;
+            border-left: 3px solid #e74c3c;
+            border-radius: 4px;
+        }
+        .sub-item strong {
+            color: #e74c3c;
+        }
+        /* 三级子项样式 */
+        .third-item {
+            margin-left: 45px;
+            margin-bottom: 6px;
+            padding-left: 5px;
+            border-left: 2px solid #bdc3c7;
+            color: #2c3e50;
+        }
+        /* 列表样式 */
+        .list-item {
+            margin-left: 25px;
+            margin-bottom: 8px;
+            padding-left: 5px;
+            border-left: 2px solid #ddd;
+        }
+        .list-item:hover {
+            background-color: #f0f8ff;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>XX考古工地总记录</h1>
+
+    <!-- 搜索区域 -->
+    <div class="search-box">
+        <input type="text" id="search-input" placeholder="输入关键词检索（如：陶、灰坑、T0101、人骨鉴定）...">
+        <button id="search-btn">搜索</button>
+    </div>
+
+    <!-- 1. 概述 -->
+    <div class="section" id="section-1">
+        <h2 class="section-title">1. 概述</h2>
+        <div class="sub-item">
+            <strong>① 历史背景</strong>
+            <div class="list-item">【此处填写工地历史背景详情，如遗址所属文化类型、历史时期、相关文献记载等】</div>
+        </div>
+        <div class="sub-item">
+            <strong>② 地理位置</strong>
+            <div class="list-item">【此处填写工地具体地理位置，如省、市、县、乡镇、村，经纬度，周边地理环境（山地、河流、聚落等）】</div>
+        </div>
+        <div class="sub-item">
+            <strong>③ 当地居民口述</strong>
+            <div class="list-item">【此处填写居民口述历史、传说、遗址相关民间记忆、过往发现经历等信息】</div>
+        </div>
+    </div>
+
+    <!-- 2. 过去的考古工作主要成果 -->
+    <div class="section" id="section-2">
+        <h2 class="section-title">2. 过去的考古工作主要成果</h2>
+        <div class="sub-item">
+            <strong>① 本次发掘的缘起</strong>
+            <div class="list-item">【填写发掘起因、背景、立项原因，如前期调查发现、学术研究需求、基建配合发掘等】</div>
+        </div>
+        <div class="sub-item">
+            <strong>② 预期目标</strong>
+            <div class="list-item">【填写本次发掘预期学术目标、工作目标，如明确遗址年代、文化内涵、聚落布局、手工业水平等】</div>
+        </div>
+        <div class="sub-item">
+            <strong>③ 发掘队的组成</strong>
+            <div class="list-item">【领队、队员姓名及单位、各成员分工（如领队、发掘员、记录员、文物修复员等）】</div>
+        </div>
+        <div class="sub-item">
+            <strong>④ 发掘计划</strong>
+            <div class="list-item">【时间规划（发掘起止时间）、探方布置（探方编号、尺寸、数量）、发掘范围、发掘步骤及技术要求】</div>
+        </div>
+        <div class="sub-item">
+            <strong>⑤ 发掘经过</strong>
+            <div class="list-item">【实际发掘流程、重要节点、关键发现过程、各阶段工作重点及完成情况】</div>
+        </div>
+        <div class="sub-item">
+            <strong>⑥ 遇到的问题与相对应的调整</strong>
+            <div class="list-item">【施工问题（如地层松散、积水）、地层识别问题、天气影响、方案调整措施及效果】</div>
+        </div>
+        <div class="sub-item">
+            <strong>⑦ 新的方法发现</strong>
+            <div class="list-item">【发掘过程中用到的新技术、新方法，以及获得的新认识、新发现】</div>
+        </div>
+    </div>
+
+    <!-- 3. 文化堆积和地层关系 -->
+    <div class="section" id="section-3">
+        <h2 class="section-title">3. 文化堆积和地层关系</h2>
+        <div class="sub-item">
+            <strong>① 地层关系图（典型和一般）</strong>
+            <div class="list-item">【地层描述（各层位颜色、质地、厚度、包含物）、层位顺序（从上至下）、堆积成因、典型地层与一般地层对比、对应图示说明及标注】</div>
+        </div>
+    </div>
+
+    <!-- 4. 文化遗迹和遗物 -->
+    <div class="section" id="section-4">
+        <h2 class="section-title">4. 文化遗迹和遗物</h2>
+        <div class="sub-item">
+            <strong>① 分期明确的遗迹</strong>
+            <div class="third-item">1）灰坑：【形制、尺寸、层位、填土特征、包含物、年代分期、功能推测】</div>
+            <div class="third-item">2）房址：【形制、尺寸、朝向、建筑结构、柱洞分布、居住面特征、年代分期、功能推测】</div>
+            <div class="third-item">3）墓葬：【形制、朝向、葬式、葬具、随葬品、墓主人信息（若可识别）、年代分期】</div>
+        </div>
+        <div class="sub-item">
+            <strong>② 分期明确的遗物</strong>
+            <div class="third-item">1）陶：【器型（鼎、罐、盆等）、纹饰（绳纹、篮纹等）、质地、颜色、制作工艺、年代分期、出土位置】</div>
+            <div class="third-item">2）瓷：【器型、釉色、纹饰、胎质、制作工艺、年代分期、出土位置、窑口推测】</div>
+            <div class="third-item">3）铜：【器型（兵器、工具、礼器等）、质地、纹饰、铸造工艺、年代分期、出土位置、保存状况】</div>
+        </div>
+        <div class="sub-item">
+            <strong>③ 分期不明确的遗迹和遗物</strong>
+            <div class="list-item">【暂未分期、零散出土、不明层位的遗迹遗物记录，含形制、特征、出土位置、保存状况及初步推测】</div>
+        </div>
+    </div>
+
+    <!-- 5. 探方笔记 -->
+    <div class="section" id="section-5">
+        <h2 class="section-title">5. 探方笔记</h2>
+        <div class="sub-item">
+            <strong>① 领队总记</strong>
+            <div class="list-item">【领队对工地整体发掘情况、进度、重要发现、存在问题、工作安排及总结性记录】</div>
+        </div>
+        <div class="sub-item">
+            <strong>② T0101-小王</strong>
+            <div class="list-item">【T0101探方发掘记录：层位描述、遗物出土情况、遗迹发现情况、每日工作进度、异常现象记录】</div>
+        </div>
+        <div class="sub-item">
+            <strong>③ T0102-小陈</strong>
+            <div class="list-item">【T0102探方发掘记录：层位描述、遗物出土情况、遗迹发现情况、每日工作进度、异常现象记录】</div>
+        </div>
+    </div>
+
+    <!-- 6. 室内整理 -->
+    <div class="section" id="section-6">
+        <h2 class="section-title">6. 室内整理</h2>
+        <div class="list-item">【遗物修复（修复方法、修复效果）、编号（编号规则、完成情况）、分类（分类标准、分类结果）、数据统计（数量、类型统计）、标本登记（标本信息、保存方式）等工作记录】</div>
+    </div>
+
+    <!-- 7. 多学科交叉合作 -->
+    <div class="section" id="section-7">
+        <h2 class="section-title">7. 多学科交叉合作</h2>
+        <div class="sub-item">
+            <strong>① 人骨鉴定</strong>
+            <div class="list-item">【鉴定单位、鉴定人员、鉴定方法、鉴定结果（性别、年龄、身高、病理情况、种族特征等）】</div>
+        </div>
+        <div class="sub-item">
+            <strong>② 植物孢粉</strong>
+            <div class="list-item">【采样位置、采样数量、检测单位、检测方法、孢粉种类、含量分析、古环境推测】</div>
+        </div>
+        <div class="sub-item">
+            <strong>③ 土壤分析</strong>
+            <div class="list-item">【采样位置、土壤类型、检测项目（pH值、有机质含量等）、检测结果、土壤成因及古环境意义】</div>
+        </div>
+        <div class="sub-item">
+            <strong>④ 动物骨骼</strong>
+            <div class="list-item">【出土位置、骨骼种类、数量、鉴定单位、鉴定方法、动物种属、驯化程度、古人类饮食及经济形态推测】</div>
+        </div>
+        <div class="sub-item">
+            <strong>⑤ 碳十四、热释光测年</strong>
+            <div class="list-item">【测年样品（遗物/地层样品）、采样位置、测年单位、测年方法、测年数据、遗址及遗物年代确定结果】</div>
+        </div>
+        <div class="sub-item">
+            <strong>⑥ 科技考古遗址复原建模</strong>
+            <div class="list-item">【建模单位、建模方法、建模范围（遗址整体/遗迹局部）、建模成果、复原意义及应用】</div>
+        </div>
+        <div class="sub-item">
+            <strong>⑦ 新的方法发现</strong>
+            <div class="list-item">【多学科合作过程中探索的新技术、新方法，以及获得的跨学科新认识、新成果】</div>
+        </div>
+    </div>
+
+    <!-- 8. 相关研究成果 -->
+    <div class="section" id="section-8">
+        <h2 class="section-title">8. 相关研究成果</h2>
+        <div class="list-item">【考古报告（已完成/待完成）、学术论文（发表期刊、作者、题目）、测年数据报告、类型学分析报告、文化关系研究成果、考古简报等】</div>
+    </div>
+
+    <!-- 9. 参考文献 -->
+    <div class="section" id="section-9">
+        <h2 class="section-title">9. 参考文献</h2>
+        <div class="list-item">【按规范格式填写相关参考文献，包括考古报告、学术专著、期刊论文、考古简报等，示例：XXX. XX遗址考古报告[M]. 北京：XX出版社，XXXX.】</div>
+    </div>
+</div>
+
+<script>
+    // 搜索功能：输入关键词，匹配对应内容
+    document.getElementById('search-btn').addEventListener('click', function() {
+        const keyword = document.getElementById('search-input').value.trim().toLowerCase();
+        const sections = document.querySelectorAll('.section');
+        let hasMatch = false;
+
+        sections.forEach(section => {
+            const sectionText = section.textContent.toLowerCase();
+            const subItems = section.querySelectorAll('.sub-item, .list-item, .third-item');
+            
+            subItems.forEach(item => {
+                item.style.display = sectionText.includes(keyword) && keyword ? 'block' : 'none';
+            });
+
+            section.style.display = keyword ? (sectionText.includes(keyword) ? 'block' : 'none') : 'block';
+            
+            if (sectionText.includes(keyword) && keyword) hasMatch = true;
+        });
+
+        if (keyword && !hasMatch) {
+            alert('未检索到相关内容，请更换关键词重试～');
+        }
+    });
+
+    // 回车触发搜索
+    document.getElementById('search-input').addEventListener('keydown', function(e) {
+        if (e.key === 'Enter') {
+            document.getElementById('search-btn').click();
+        }
+    });
+</script>
+
+</body>
+</html>
